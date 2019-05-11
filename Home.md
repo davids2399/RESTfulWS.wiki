@@ -20,7 +20,7 @@ Dependencias: **apache.commons** | **log4j** | **spring framework** | **jackson*
 **getFilesJSON()** Nos trae los archivos del directorio en formato JSON
 **getFilesXML()** Permite obtener los archivos del directorio en XML
 
--- **Notify** 
+- **Notify** 
 **showOptions()** Nos despliega todas las opciones disponibles 
 **getNotificationsJSON()** Obtiene las notificaciones en formato json 
 **getNotificationsXML()** Obtiene las notificaciones en formato XML 
