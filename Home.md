@@ -8,7 +8,7 @@ Propiedades: **org.springframework-version 4.2.5.RELEASE** | **org.aspectj-versi
 
 Dependencias: **apache.commons** | **log4j** | **spring framework** | **jackson** | **glassfish server** | **javax.servlet.jsp**
 
-##Clases
+## Clases
 - **File**
 **showOptions()** Nos despliega todas las opciones disponibles
 **downloadFile()** Descargar archivos 
